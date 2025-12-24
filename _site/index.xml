@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Articles</title>
+<link>https://your-website-url.example.com/</link>
+<atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
+<description>A blog built with Quarto</description>
+<generator>quarto-1.8.24</generator>
+<lastBuildDate>Tue, 09 Dec 2025 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>Welcome To My Blog</title>
+  <dc:creator>Tristan O&#39;Malley</dc:creator>
+  <link>https://your-website-url.example.com/posts/welcome/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This is the first post in a Quarto blog. Welcome!</p>
+<p><img src="https://your-website-url.example.com/posts/welcome/thumbnail.jpg" class="img-fluid"></p>
+<p>Since this post doesn’t specify an explicit <code>image</code>, the first image in the post will be used in the listing page of posts.</p>
+
+
+
+ ]]></description>
+  <category>news</category>
+  <guid>https://your-website-url.example.com/posts/welcome/</guid>
+  <pubDate>Tue, 09 Dec 2025 08:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Concious thinking</title>
+  <dc:creator>Yonas Gebre</dc:creator>
+  <link>https://your-website-url.example.com/posts/concious-thinking/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>In the realm of highly technical professions there is one skill that is not talked about enough but I believe is an essential skill — Concious thinking. Richard Fynmen calls it Focus. I think a better name that does justice to what it is is concious thinking. It is the skill or ability to be aware of what the mind is thinking at any given instant and making concious descions on the next thinking step.</p>
+<p>Why is it important? This article tries to address this question.</p>
+<p>An example: A sufficiently difficult problem that has multiple thinking steps to get to the solution. Outline each possible Path of thinking (I’m thinking a figure)</p>
+<p>You have to bruteforce everychild.</p>
+
+
+
+ ]]></description>
+  <category>draft</category>
+  <guid>https://your-website-url.example.com/posts/concious-thinking/</guid>
+  <pubDate>Wed, 22 May 2024 07:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,15 @@
+---
+title: "Concious thinking"
+author: "Yonas Gebre"
+date: "2024-05-22"
+categories: [draft]
+---
+
+In the realm of highly technical professions there is one skill that is not talked about enough but I believe is an essential skill — Concious thinking. Richard Fynmen calls it Focus. I think a better name that does justice to what it is is concious thinking. It is the skill or ability to be aware of what the mind is thinking at any given instant and making concious descions on the next thinking step.
+
+Why is it important? This article tries to address this question.
+
+An example: A sufficiently difficult problem that has multiple thinking steps to get to
+the solution. Outline each possible Path of thinking (I'm thinking a figure)
+
+You have to bruteforce everychild.

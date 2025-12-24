@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "posts/test-blog-one/index.html",
+    "href": "posts/test-blog-one/index.html",
+    "title": "Test Blog One: Building Momentum",
+    "section": "",
+    "text": "Kicking off a simple test entry to make sure new posts flow through the blog layout without any extra setup."
+  },
+  {
+    "objectID": "posts/test-blog-one/index.html#what-this-checks",
+    "href": "posts/test-blog-one/index.html#what-this-checks",
+    "title": "Test Blog One: Building Momentum",
+    "section": "What this checks",
+    "text": "What this checks\n\nFront matter rendering with custom categories\nBasic markdown sections and lists\nHow posts appear without a featured image"
+  },
+  {
+    "objectID": "posts/test-blog-one/index.html#quick-snippet",
+    "href": "posts/test-blog-one/index.html#quick-snippet",
+    "title": "Test Blog One: Building Momentum",
+    "section": "Quick snippet",
+    "text": "Quick snippet\nRemember to keep posts short while testing. Long form content is great once the structure is dialed in."
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code."
+  },
+  {
+    "objectID": "posts/test-blog-two/index.html",
+    "href": "posts/test-blog-two/index.html",
+    "title": "Test Blog Two: Shipping the Demo",
+    "section": "",
+    "text": "Second test entry to verify listing order, dates, and category filters."
+  },
+  {
+    "objectID": "posts/test-blog-two/index.html#highlights",
+    "href": "posts/test-blog-two/index.html#highlights",
+    "title": "Test Blog Two: Shipping the Demo",
+    "section": "Highlights",
+    "text": "Highlights\n\nConfirms multiple posts render side by side\nUses straightforward text to keep the layout clean\nServes as a sandbox for tweaking styles in future passes\n\n\nNext steps\nOnce the tests look good, swap in real content and images to complete the publication flow."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Articles",
+    "section": "",
+    "text": "Welcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nDec 9, 2025\n\n\nTristan O’Malley\n\n\n\n\n\n\n\n\n\n\n\n\nConcious thinking\n\n\n\ndraft\n\n\n\n\n\n\n\n\n\nMay 22, 2024\n\n\nYonas Gebre\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/concious-thinking/index.html",
+    "href": "posts/concious-thinking/index.html",
+    "title": "Concious thinking",
+    "section": "",
+    "text": "In the realm of highly technical professions there is one skill that is not talked about enough but I believe is an essential skill — Concious thinking. Richard Fynmen calls it Focus. I think a better name that does justice to what it is is concious thinking. It is the skill or ability to be aware of what the mind is thinking at any given instant and making concious descions on the next thinking step.\nWhy is it important? This article tries to address this question.\nAn example: A sufficiently difficult problem that has multiple thinking steps to get to the solution. Outline each possible Path of thinking (I’m thinking a figure)\nYou have to bruteforce everychild."
+  }
+]
